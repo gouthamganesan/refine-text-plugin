@@ -7,5 +7,5 @@ export const PRESET_CATEGORIES = {
 
 export const OLLAMA_CONFIG = {
   BASE_URL: "http://localhost:11434/api/generate",
-  MODEL: "gemma3:1b",
+  MODEL: "gemma3:4b",
 } as const;

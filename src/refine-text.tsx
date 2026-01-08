@@ -48,12 +48,13 @@ export default function Command() {
         customInstructions: values.customInstructions,
       });
 
-      await Clipboard.copy(refined);
+      // Paste the refined text at the cursor position
+      await Clipboard.paste(refined);
       await popToRoot({ clearSearchBar: true });
       await closeMainWindow();
       await showToast({
         style: Toast.Style.Success,
-        title: "Refined text copied to clipboard",
+        title: "Refined text pasted",
       });
     } catch (err) {
       const errorMessage = err instanceof Error ? err.message : "Failed to refine text";
